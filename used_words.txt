@@ -85,3 +85,4 @@ unique
 racism
 shareholder
 lay
+similar
