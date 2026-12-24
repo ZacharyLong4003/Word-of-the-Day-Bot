@@ -106,3 +106,4 @@ operate
 during
 video
 memo
+all
